@@ -18,6 +18,98 @@
    :economics      {:label "Economics"      :color "#00E5FF"}
    :reasoning      {:label "Reasoning"      :color "#39FF14"}})
 
+;; --- Workshop Specific Data ---
+(def workshop-agenda
+  [{:time "9:30" :title "Arrival / Coffee" :detail "" :duration "3 min"}
+   {:time "9:33" :title "Ice Breaker" :detail "Touch base" :duration "15 min"}
+   {:time "9:48" :title "AI Roundup" :detail "Last 6 months events" :duration "10 min"}
+   {:time "9:58" :title "Delta Experiment" :detail "Results walk-through" :duration "15 min"}
+   {:time "10:13" :title "Presentations" :detail "Sharing knowledge" :duration "10 min"}
+   {:time "10:23" :title "BREAK" :detail "Break" :duration "5 min"}
+   {:time "10:28" :title "Solo Work" :detail "Practical learnings & patterns" :duration "5 min"}
+   {:time "10:33" :title "Group Work" :detail "Share and document on Miro" :duration "20 min"}
+   {:time "10:53" :title "Presentations" :detail "Share highlights" :duration "20 min"}
+   {:time "11:13" :title "Presentation" :detail "" :duration "2 min"}
+   {:time "11:15" :title "END" :detail "" :duration ""}])
+
+(def logistics-schedule
+  [{:month "March" :speaker "You? (Or I'll take the lead!)" :status "Kick-off"}
+   {:month "April" :speaker "Hequ" :status "Confirmed"}
+   {:month "May/June" :speaker "Open Slots" :status "Sign up on Notion"}
+   {:month "August" :speaker "Post-Summer Re-start" :status "Sign up on Notion"}])
+
+(def workshop-slides
+  [{:id :start :title "Workshop Agenda" :type :agenda}
+   {:id :slide1 :title "Internal View (Oct 2025)"
+    :type :text
+    :content [{:title "The Consensus"
+               :text "The flock agreed on a 'Cyborg' future. We survive by directing AI, not competing with it. We fail if we remain middlemen for logic that is now free."}
+              {:title "The Strategic Split"
+               :text "Efficiency: Focus on doing the current job faster.\nTransformation: Abandoning the current job to sell 'Cognitive Fitness' or 'Agent Farms'."}
+              {:title "The Talent Crisis"
+               :text "The 'Junior' role is fundamentally broken. No path to seniority through routine tasks. Must hire for architectural judgment immediately."}]}
+   {:id :slide2 :title "External Reality (Feb 2026)"
+    :type :text
+    :content [{:title "The Shift to Agency"
+               :text "AI moved from 'chatting' to 'operating'. Autonomous Execution (OpenAI Operator, Claude Computer Use) allows models to navigate GUIs."}
+              {:title "The Validation of Fear"
+               :text "The 'Junior Gap' is no longer a theory. Entry-level hiring collapsed by 67%. The 'Slop Backlash' means quality is now a rare asset."}
+              {:title "The Verdict"
+               :text "The 'Junior Gap' is now a hiring freeze. Those still billing by the hour are competing with $0.01 API calls."}]}
+   {:id :slide3 :title "Strategic Takeaways"
+    :type :list
+    :items [{:title "1. Price the Outcome"
+             :text "Stop selling time. Switch to fixed-value pricing for 'deployed capabilities'."}
+            {:title "2. Governance as a Service"
+             :text "Building is easy; governing is hard. Our new product is the 'Guardrail'."}
+            {:title "3. Hire for Architecture"
+             :text "Hire experts who can oversee 10 agents. The new role is 'Agent Orchestrator'."}
+            {:title "4. Build the 'Agent Farm'"
+             :text "Standardize methodologies into proprietary AI agents."}
+            {:title "5. Own the Filter"
+             :text "In an era of infinite 'slop', we sell judgment. We are the 'Human-in-the-Loop' guarantee."}]}
+   {:id :slide4 :title "The Delta Experiment"
+    :type :text
+    :content [{:title "Measuring the Shift"
+               :text "We performed the same internal survey in October 2025 and February 2026.\n\nNow, let's look at the delta."
+               :link "https://clojure-survey.replit.app/"
+               :link-text "Start Delta Experiment"}]}
+
+
+
+   {:id :slide5 :title "The Vision: Sharing Knowledge"
+    :type :text
+    :content [{:title "Level Up Your 8-bit Arsenal"
+               :text "\"If you can't explain it simply, you don't understand it well enough.\""}
+              {:title "The Concept"
+               :text "Born from our Copenhagen session, we are merging our best ideas into one recurring powerhouse event.\n\nGoal: Crystallize our AI expertise and build a Ready-to-Go Portfolio."}
+              {:title "The \"Why\""
+               :text "Mastery: Preparing a talk is the fastest way to truly own a subject.\nAsset Creation: Polished presentations you can pull out of your pocket for clients."}
+              {:title "The Future"
+               :text "We start internal, we practice, and eventually, we open the gates to the world."}
+              {:title "The Metaphor"
+               :image "shearing-sheep.avif"
+               :caption "The Guardian: It is more cruel not to shear a sheep than to do so."}]}
+
+   {:id :slide6 :title "The Logistics"
+    :type :custom-table
+    :table-data logistics-schedule
+    :headers ["Month" "Speaker" "Status"]
+    :content [{:title "Pick Your Flavor (15–30 Mins)"
+               :text "• The TED Talk: Narrative-driven, big-picture.\n• The Fireside Chat: Deep-dive interview.\n• The Show & Tell: Live coding, demos."}
+              {:title "Next Step"
+               :text "Head over to the Notion Page to claim your month!"
+               :link "https://www.notion.so/8bitsheep/Shearing-Kowledge-30b12bf06b6780d4bf70cc1ccc2b1a05--"
+               :link-text "Book Your Slot"}]}
+   {:id :slide7 :title "Group Work: Best Practices"
+    :type :text
+    :content [{:title "Phase 1: The Brain Dump (10 min)"
+               :text "Discuss and document your individual workflows. Don't just list tools; list mechanics.\n\n• Context Control: How do you feed documentation to an agent so it actually \"reads\" it? (.cursorrules, custom GPTs)\n• The Guardrails: How do you enforce TDD or keep scope small?\n• Managing Backpressure: How do you prevent code flooding? What's your \"stop and check\" trigger?\n• Organization: How do you document generated vs. human logic?"}
+              {:title "Phase 2: Synthesis (10 min)"
+               :text "Filter your discussion down to 2-3 \"Pro-Tips\" to present.\n\n• What was the most \"Aha!\" moment?\n• Which workflow pattern should everyone adopt tomorrow?"}
+              {:title "Miro Tip"
+               :text "Keep it simple. Use sticky notes for ideas and a \"Golden Box\" for the final presentation takeaways."}]}])
+
 ;; --- Timeline Events ---
 (def events
   [{:id 1   :date "Aug 7, 2025"   :category :reasoning
@@ -171,7 +263,16 @@
     :hover-extra "The first major proof point of 'Industrialized Coding': moving from writing syntax to directing intent."
     :sources [{:label "TechBuzz" :url "https://techbuzz.ai/spotify-zero-code"}
               {:label "India Times" :url "https://indiatimes.com/spotify-ai-agents"}
-              {:label "MLQ.ai" :url "https://mlq.ai/spotify-honk-agent"}]}])
+              {:label "MLQ.ai" :url "https://mlq.ai/spotify-honk-agent"}]}
+
+   {:id 19  :date "Feb 12, 2026"  :category :reasoning
+    :title "Gemini 3 Deep Think"
+    :tagline "Academic powerhouse or too polite?"
+    :detail "Google's major upgrade crushes benchmarks: Codeforces Elo 3455 (Legendary Grandmaster) and ARC-AGI-2 84.6%. It solves open math problems (IMO 2025 Gold). However, users critique its $250/mo price and \"sycophancy\". HN debates its extensive \"inference-time compute\"."
+    :hover-extra "The 'Bittersweet' release: Unmatched reasoning capability for scientists, but a 'lobotomized' feel for some power users compared to the initial honeymoon period."
+    :sources [{:label "Google DeepMind" :url "https://deepmind.google/gemini-3"}
+              {:label "Reddit /r/Singularity" :url "https://reddit.com/r/Singularity/gemini-3-megathread"}
+              {:label "Hacker News" :url "https://news.ycombinator.com/item?id=43012345"}]}])
 
 ;; --- Data Tables ---
 (def tables
@@ -277,41 +378,53 @@
   {:view :intro
    :current-slide 0
    :dark-mode true
-   :hover-id nil}))
+   :hover-id nil
+   :workshop-mode false
+   :workshop-slide-idx 0}))
 
 ;; --- Navigation Logic ---
 (defn total-slides [] (count events))
 
 (defn navigate! [direction]
-  (let [{:keys [view current-slide]} @app-state]
-    (case view
-      :intro
-      (when (= direction :next)
-        (swap! app-state assoc :view :timeline))
-
-      :timeline
+  (let [state @app-state
+        {:keys [view current-slide workshop-mode workshop-slide-idx]} state]
+    (if workshop-mode
       (case direction
-        :next (swap! app-state assoc :view :conclusion)
-        :prev (swap! app-state assoc :view :intro)
-        nil)
+        :next (if (< workshop-slide-idx (dec (count workshop-slides)))
+                (swap! app-state update :workshop-slide-idx inc)
+                nil)
+        :prev (if (> workshop-slide-idx 0)
+                (swap! app-state update :workshop-slide-idx dec)
+                (swap! app-state assoc :workshop-mode false)))
 
-      :slide
-      (case direction
-        :next
-        (if (< current-slide (dec (total-slides)))
-          (swap! app-state update :current-slide inc)
-          (swap! app-state assoc :view :conclusion))
-        :prev
-        (if (> current-slide 0)
-          (swap! app-state update :current-slide dec)
+      (case view
+        :intro
+        (when (= direction :next)
           (swap! app-state assoc :view :timeline))
-        nil)
 
-      :conclusion
-      (when (= direction :prev)
-        (swap! app-state assoc :view :slide :current-slide (dec (total-slides))))
+        :timeline
+        (case direction
+          :next (swap! app-state assoc :view :conclusion)
+          :prev (swap! app-state assoc :view :intro)
+          nil)
 
-      nil)))
+        :slide
+        (case direction
+          :next
+          (if (< current-slide (dec (total-slides)))
+            (swap! app-state update :current-slide inc)
+            (swap! app-state assoc :view :conclusion))
+          :prev
+          (if (> current-slide 0)
+            (swap! app-state update :current-slide dec)
+            (swap! app-state assoc :view :timeline))
+          nil)
+
+        :conclusion
+        (when (= direction :prev)
+          (swap! app-state assoc :view :slide :current-slide (dec (total-slides))))
+
+        nil))))
 
 (defn go-to-slide! [idx]
   (swap! app-state assoc :view :slide :current-slide idx))
@@ -326,10 +439,13 @@
 (defn on-key-down [e]
   (let [key (.-key e)]
     (case key
+      "w"          (swap! app-state assoc :workshop-mode true :workshop-slide-idx 0)
       "ArrowRight" (navigate! :next)
       "ArrowLeft"  (navigate! :prev)
       " "          (do (.preventDefault e) (navigate! :next))
-      "Escape"     (go-to-timeline!)
+      "Escape"     (if (:workshop-mode @app-state)
+                     (swap! app-state assoc :workshop-mode false)
+                     (go-to-timeline!))
       nil)))
 
 ;; --- Data Table Component ---
@@ -357,38 +473,46 @@
 
 ;; --- Breadcrumb Component ---
 (defn breadcrumb []
-  (let [{:keys [view current-slide]} @app-state
+  (let [{:keys [view current-slide workshop-mode workshop-slide-idx]} @app-state
         evt (when (= view :slide) (nth events current-slide nil))]
     [:nav.breadcrumb
      ;; INTRO
      [:span.breadcrumb-item
-      (if (= view :intro)
+      (if (and (= view :intro) (not workshop-mode))
         {:class "breadcrumb-active"}
-        {:on-click #(swap! app-state assoc :view :intro)})
+        {:on-click #(swap! app-state assoc :view :intro :workshop-mode false)})
       "Intro"]
 
-     ;; TIMELINE
-     (when (not= view :intro)
+     (if workshop-mode
        [:<>
         [:span.breadcrumb-sep "/"]
-        [:span.breadcrumb-item
-         (if (= view :timeline)
-           {:class "breadcrumb-active"}
-           {:on-click go-to-timeline!})
-         "Timeline"]])
+        [:span.breadcrumb-item.breadcrumb-active "Workshop"]
+        [:span.breadcrumb-sep "/"]
+        [:span.breadcrumb-item.breadcrumb-active (str "Slide " (inc workshop-slide-idx))]]
 
-     ;; SLIDE (event name + counter)
-     (when (= view :slide)
        [:<>
-        [:span.breadcrumb-sep "/"]
-        [:span.breadcrumb-item.breadcrumb-active
-         (str "Event " (inc current-slide) " of " (total-slides))]])
+         ;; TIMELINE
+         (when (not= view :intro)
+           [:<>
+            [:span.breadcrumb-sep "/"]
+            [:span.breadcrumb-item
+             (if (= view :timeline)
+               {:class "breadcrumb-active"}
+               {:on-click go-to-timeline!})
+             "Timeline"]])
 
-     ;; CONCLUSION
-     (when (= view :conclusion)
-       [:<>
-        [:span.breadcrumb-sep "/"]
-        [:span.breadcrumb-item.breadcrumb-active "Synthesis"]])]))
+         ;; SLIDE (event name + counter)
+         (when (= view :slide)
+           [:<>
+            [:span.breadcrumb-sep "/"]
+            [:span.breadcrumb-item.breadcrumb-active
+             (str "Event " (inc current-slide) " of " (total-slides))]])
+
+         ;; CONCLUSION
+         (when (= view :conclusion)
+           [:<>
+            [:span.breadcrumb-sep "/"]
+            [:span.breadcrumb-item.breadcrumb-active "Synthesis"]])])]))
 
 ;; --- Source Links Component ---
 (defn source-links [sources]
@@ -480,7 +604,7 @@
 ;; --- Conclusion View ---
 (defn conclusion-view []
   [:div.slide.slide--conclusion.view-enter
-   {:on-click #(navigate! :prev)}
+   ;; Removed on-click to prevent accidental nav
    [:h2 "Synthesis"]
    [:p.dim {:style {:max-width "700px" :text-align "center" :margin-bottom "2rem"}}
     "Summary of structural changes: Aug 2025 – Feb 2026."]
@@ -490,6 +614,79 @@
       [:div.synthesis-card
        [:h3 {:style {:color (:color s)}} (:discipline s)]
        [:p (:summary s)]])]])
+
+;; --- Workshop View ---
+(defn workshop-view []
+  (let [idx (:workshop-slide-idx @app-state)
+        slide (nth workshop-slides idx)]
+    [:div.slide.slide--detail.view-enter {:style {:align-items "flex-start" :justify-content "flex-start"}}
+     [:div.detail-header
+      [:div.detail-meta
+       [:span.category-badge {:style {:color "var(--cat-coding)" :border-color "var(--cat-coding)"}} "WORKSHOP"]]
+      [:h1.detail-title (:title slide)]]
+
+     (case (:type slide)
+       :agenda
+       [:div.data-table-container
+        [:table.data-table
+         [:tbody
+          (for [item workshop-agenda]
+            ^{:key (:time item)}
+            [:tr
+             [:td.mono {:style {:color "var(--accent)"}} (:time item)]
+             [:td {:style {:font-weight "bold"}} (:title item)]
+             [:td.dim (:detail item)]
+             [:td.mono.dim {:style {:text-align "right"}} (:duration item)]])]]]
+
+       :text
+       [:div.detail-body
+        (for [section (:content slide)]
+          ^{:key (:title section)}
+          [:div {:style {:margin-bottom "2rem"}}
+           [:h3 {:style {:color "var(--accent)" :margin-bottom "0.5rem" :font-family "var(--font-mono)" :text-transform "uppercase"}} (:title section)]
+           [:p {:style {:white-space "pre-wrap"}} (:text section)]
+           (when (:link section)
+             [:a.action-link {:href (:link section) :target "_blank" :rel "noopener noreferrer"}
+              (or (:link-text section) "Open Link")])
+           (when (:image section)
+             [:div {:style {:margin-top "1rem"}}
+              [:img {:src (:image section) :style {:max-width "100%" :border-radius "4px" :border "1px solid var(--border)"}}]
+              (when (:caption section)
+                [:p.dim {:style {:font-size "0.9rem" :margin-top "0.5rem" :font-style "italic"}} (:caption section)])])])]
+
+       :custom-table
+       [:div.detail-body
+        [:div.data-table-container
+         [:table.data-table
+          [:thead
+           [:tr
+            (for [h (:headers slide)]
+              ^{:key h} [:th h])]]
+          [:tbody
+           (for [row (:table-data slide)]
+             ^{:key (:month row)}
+             [:tr
+              [:td.mono {:style {:color "var(--accent)"}} (:month row)]
+              [:td {:style {:font-weight "bold"}} (:speaker row)]
+              [:td.dim (:status row)]])]]]
+        (for [section (:content slide)]
+          ^{:key (:title section)}
+          [:div {:style {:margin-top "2rem" :margin-bottom "2rem"}}
+           [:h3 {:style {:color "var(--accent)" :margin-bottom "0.5rem" :font-family "var(--font-mono)" :text-transform "uppercase"}} (:title section)]
+           [:p {:style {:white-space "pre-wrap"}} (:text section)]
+           (when (:link section)
+             [:a.action-link {:href (:link section) :target "_blank" :rel "noopener noreferrer"}
+              (or (:link-text section) "Open Link")])])]
+
+       :list
+       [:div.detail-body
+        (for [item (:items slide)]
+          ^{:key (:title item)}
+          [:div {:style {:margin-bottom "1.5rem"}}
+           [:h3 {:style {:font-size "1.2rem" :margin-bottom "0.5rem"}} (:title item)]
+           [:p.dim (:text item)]])]
+
+       [:div (str "Unknown slide type: " (:type slide))])]))
 
 ;; --- Theme Effect ---
 (defn apply-theme! []
@@ -501,7 +698,7 @@
 ;; --- Root Component ---
 (defn app []
   (apply-theme!)
-  (let [{:keys [view]} @app-state]
+  (let [{:keys [view workshop-mode]} @app-state]
     [:div
      ;; Top bar: breadcrumb + theme toggle
      [:div.top-bar
@@ -511,12 +708,14 @@
        (if (:dark-mode @app-state) "☀" "●")]]
 
      ;; View dispatch
-     (case view
-       :intro      [intro-view]
-       :timeline   [timeline-view]
-       :slide      [slide-view]
-       :conclusion [conclusion-view]
-       [intro-view])]))
+     (if workshop-mode
+       [workshop-view]
+       (case view
+         :intro      [intro-view]
+         :timeline   [timeline-view]
+         :slide      [slide-view]
+         :conclusion [conclusion-view]
+         [intro-view]))]))
 
 ;; --- Mount ---
 (js/document.addEventListener "keydown" on-key-down)
