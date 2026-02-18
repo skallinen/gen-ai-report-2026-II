@@ -118,7 +118,7 @@
     :detail "OpenAI introduced \"Thinking Mode\". The model plans and corrects errors before outputting. This moved baseline capability from general assistance to technical problem solving. Organizations noted that smarter systems require integration, not just data."
     :hover-extra "Architectural change: the model abstracts and error-corrects before generation."
     :table-id :frontier-models
-    :sources [{:label "ETC Journal" :url "https://etcjournal.com/2025/09/01/three-biggest-ai-stories-in-august-2025/"}
+    :sources [{:label "OpenAI" :url "https://openai.com/index/introducing-gpt-5/"}
               {:label "Crescendo AI" :url "https://crescendo.ai/news"}
               {:label "Openfabric AI" :url "https://openfabric.ai/ai-in-2025-milestones-and-what-to-expect-in-2026"}]}
 
@@ -151,7 +151,7 @@
     :tagline "Measuring abstract intent translation."
     :detail "The 'Pelican SVG Test' — code a pelican riding a bicycle — became a benchmark for translating abstract concepts into structure. Simultaneously, Apple closed 'Project Titan' to focus on generative AI."
     :hover-extra "A test of spatial reasoning. Apple's pivot marked a shift from hardware to generative software."
-    :sources [{:label "AI Timeline" :url "https://dentro.de/ai"}
+    :sources [{:label "Simon Willison" :url "https://simonwillison.net/tags/pelican-riding-a-bicycle/"}
               {:label "HN: Year in LLMs" :url "https://news.ycombinator.com/item?id=42584400"}]}
 
    {:id 6   :date "Nov 18, 2025"  :category :multimodal
@@ -160,7 +160,7 @@
     :detail "Google released deep search capabilities. 1M+ token context allows for large-scale document synthesis. Scored 76.2% on SWE-bench Verified."
     :hover-extra "Large context windows enable new analysis tasks previously impossible."
     :table-id :november-convergence
-    :sources [{:label "Openfabric AI" :url "https://openfabric.ai/ai-in-2025-milestones-and-what-to-expect-in-2026"}
+    :sources [{:label "Google Blog" :url "https://blog.google/products/gemini/gemini-3/"}
               {:label "Crescendo AI" :url "https://crescendo.ai/news"}]}
 
    {:id 7   :date "Nov 19, 2025"  :category :coding
@@ -176,7 +176,7 @@
     :tagline "Context compaction and reduced tokens."
     :detail "Reached 80.9% on SWE-bench Verified. 'Context compaction' reduces output tokens by 76% for medium-effort tasks. Includes programmatic tool calling."
     :hover-extra "Ability to handle ambiguity made it suited for production workflows."
-    :sources [{:label "Anthropic" :url "https://anthropic.com/news/claude-opus-4-5"}
+    :sources [{:label "Anthropic" :url "https://www.anthropic.com/news/claude-opus-4-5"}
               {:label "AI News Hub" :url "https://ainewshub.org/anthropic-releases-claude-opus-4-5"}
               {:label "Silicon Republic" :url "https://siliconrepublic.com/machines/anthropic-claude-opus-4-5-coding"}]}
 
@@ -204,7 +204,7 @@
     :detail "Steve Yegge's concept for managing 20-30 concurrent coding agents. Thesis: specialized orchestration platforms will replace traditional IDEs for industrialized coding."
     :hover-extra "Treats agents as persistent identities backed by Git. A 'Refinery' agent manages the merge queue."
     :table-id :gas-town-hierarchy
-    :sources [{:label "Yegge's Medium" :url "https://steve-yegge.medium.com/welcome-to-gas-town-f7a9d70269d6"}
+    :sources [{:label "Yegge's Medium" :url "https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04"}
               {:label "Startup Hub" :url "https://startuphub.ai/the-ide-is-dead-yegge-predicts-ais-overhaul-of-software-development-by-2026"}
               {:label "HN Discussion" :url "https://news.ycombinator.com/item?id=42903407"}]}
 
@@ -229,7 +229,7 @@
     :tagline "Designing for agents."
     :detail "Argument: software survives by 'saving cognition'. Interfaces must be intuitive for agents. The 'Beads' project demonstrated a CLI designed for agent consumption to reduce hallucination."
     :hover-extra "Shift in design pressure: Agent consumption is now a primary requirement alongside human usability."
-    :sources [{:label "Yegge's Medium" :url "https://steve-yegge.medium.com/software-survival-3-0-fc0f1f0cf5d1"}]}
+    :sources [{:label "Yegge's Medium" :url "https://steve-yegge.medium.com/software-survival-3-0-cd3d4c3a502"}]}
 
    {:id 15  :date "Feb 3, 2026"   :category :infrastructure
     :title "Oracle Infrastructure"
@@ -261,8 +261,8 @@
     :tagline "Top engineers stopped writing code in December."
     :detail "Co-CEO Gustav Söderström announced that top developers have written 0% of code by hand since December 2025. Using 'Honk' and Claude Code, humans now orchestrate and review. Development cycles accelerated significantly."
     :hover-extra "The first major proof point of 'Industrialized Coding': moving from writing syntax to directing intent."
-    :sources [{:label "TechBuzz" :url "https://techbuzz.ai/spotify-zero-code"}
-              {:label "India Times" :url "https://indiatimes.com/spotify-ai-agents"}
+    :sources [{:label "TechCrunch" :url "https://techcrunch.com/2026/02/12/spotify-says-its-best-developers-havent-written-a-line-of-code-since-december-thanks-to-ai/"}
+              {:label "Hacker News" :url "https://news.ycombinator.com/item?id=46995241"}
               {:label "MLQ.ai" :url "https://mlq.ai/spotify-honk-agent"}]}
 
    {:id 19  :date "Feb 12, 2026"  :category :reasoning
@@ -270,7 +270,7 @@
     :tagline "Academic powerhouse or too polite?"
     :detail "Google's major upgrade crushes benchmarks: Codeforces Elo 3455 (Legendary Grandmaster) and ARC-AGI-2 84.6%. It solves open math problems (IMO 2025 Gold). However, users critique its $250/mo price and \"sycophancy\". HN debates its extensive \"inference-time compute\"."
     :hover-extra "The 'Bittersweet' release: Unmatched reasoning capability for scientists, but a 'lobotomized' feel for some power users compared to the initial honeymoon period."
-    :sources [{:label "Google DeepMind" :url "https://deepmind.google/gemini-3"}
+    :sources [{:label "Google Blog" :url "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-deep-think/"}
               {:label "Reddit /r/Singularity" :url "https://reddit.com/r/Singularity/gemini-3-megathread"}
               {:label "Hacker News" :url "https://news.ycombinator.com/item?id=43012345"}]}])
 
